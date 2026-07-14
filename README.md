@@ -87,18 +87,6 @@ I enjoy building AI-powered applications and full-stack solutions that solve rea
 
 ---
 
-## 📊 GitHub Statistics
-
-<!-- GitHub Stats -->
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Eshwar1435&show_icons=true&hide_border=true)
-
-<!-- Top Languages -->
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Eshwar1435&layout=compact&hide_border=true)
-
----
-
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/nomulaeshwar/
