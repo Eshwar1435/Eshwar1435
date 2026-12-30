@@ -1,97 +1,35 @@
-# Hi there 👋, I'm Eshwar Nomula
+# Hi, I'm Eshwar Nomula 👋
 
-### AI Engineer | Full Stack Developer | B.Tech CSE (AI & ML)
+**Full-stack development · Applied AI · B.Tech CSE (AI & ML) at SR University**
 
-> *Exploring AI, building software, and solving real-world problems through technology.*
+[LinkedIn](https://www.linkedin.com/in/nomulaeshwar/) · [Email](mailto:eshwarnomula14@gmail.com)
 
----
+I build web applications and enjoy working on the backend, especially the parts that keep data consistent when plans change. In RepairFlow AI, that meant figuring out how to reassign a cancelled appointment without double-booking a technician.
 
-## 👨‍💻 About Me
+I'm currently building **RepoLens**, a tool to help developers understand unfamiliar codebases. I'm starting with the Python backend.
 
-I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning at **SR University**.
+## Selected projects
 
-I enjoy building AI-powered applications and full-stack solutions that solve real-world problems. My interests span Machine Learning, Deep Learning, Backend Development, and modern software engineering practices. I'm continuously learning by building projects, conducting research, and exploring new technologies.
+| Project | What I worked on |
+| --- | --- |
+| [RepairFlow AI](https://github.com/Eshwar1435/repairflow-ai) | Used Gemini to extract scheduling details from customer replies and PostgreSQL to manage technician availability, cancellations, and waitlists. |
+| **PantryPal** | Built pantry creation and member management for a shared inventory app. Our team used MongoDB transactions and Socket.IO for real-time updates. |
+| **CreditPathAI** | Connected a React interface to a Flask backend to make machine learning predictions available through a web app during my Infosys Springboard internship. |
 
----
+## Experience
 
-## 🚀 Currently Working On
+At **QuntamNique**, I worked on role-based access control, built REST APIs with Node.js and Express, and connected them to React components.
 
-- 🏛️ Developer Museum
-- 🛠️ SQL Debugger
-- 🤟 Text-to-Sign
-- 🐗 Wild Boar Voice Recognition
+## Tools I use
 
----
+- **Languages** — Python, Java, JavaScript, SQL
+- **Web** — React, Node.js, Express, Flask, FastAPI
+- **Data** — PostgreSQL, MongoDB, MySQL
+- **AI and developer tools** — LangGraph, Gemini API, Git, Postman
 
-## 🌱 Currently Learning
+## Research
 
-- Machine Learning
-- Deep Learning
-- Backend Development
-- Computer Vision
-- NLP
+I co-authored two IEEE conference papers on medical image analysis in 2025.
 
----
-
-## 💻 Tech Stack
-
-### Languages
-- Python
-- Java
-- JavaScript
-- SQL
-
-### Frontend
-- React
-- HTML
-- CSS
-
-### Backend
-- Node.js
-- Express.js
-- Flask
-- FastAPI
-
-### Databases
-- MongoDB
-- MySQL
-- PostgreSQL
-
-### AI / ML
-- TensorFlow
-- PyTorch
-- Scikit-learn
-
-### Tools
-- Git
-- GitHub
-- Postman
-- VS Code
-
----
-
-## 📌 Featured Projects
-
-- 📰 Fake News Detection
-- 🌿 Ayurvedic Medicinal Plants
-- 🏛️ Developer Museum *(In Progress)*
-- 🛠️ SQL Debugger *(In Progress)*
-- 🤟 Text-to-Sign *(In Progress)*
-
----
-
-## 📄 Research & Publications
-
-- Alzheimer's Disease Detection from Brain MRI using Transfer Learning (IEEE ICERECT 2025)
-- Skin Cancer Detection Using CNN with InceptionV3 (IEEE ICSCSS 2025)
-
----
-
-## 🤝 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/nomulaeshwar/
-- 📧 Email: eshwarnomula14@gmail.com
-
----
-
-⭐ *Thanks for visiting my profile! I'm always open to learning, collaborating, and building impactful projects.*
+- *Alzheimer's Disease Detection from Brain MRI using Transfer Learning* — ICERECT
+- *Skin Cancer Detection Using CNN with InceptionV3* — ICSCSS
